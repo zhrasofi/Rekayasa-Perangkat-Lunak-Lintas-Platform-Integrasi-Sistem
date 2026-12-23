@@ -1,0 +1,181 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+  color: #172033;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.dashboard {
+  width: 94%;
+  max-width: 1200px;
+  min-height: 620px;
+  margin: 20px auto;
+  padding: 40px 24px 20px;
+  background: #f7f9fc;
+  border-left: 1px solid #e0e4e9;
+  border-right: 1px solid #e0e4e9;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  margin-bottom: 35px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  background: #22c55e;
+  border-radius: 50%;
+}
+
+.brand h2 {
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.brand h2 span {
+  color: #3985f6;
+}
+
+.subtitle {
+  margin: 25px 0 0 54px;
+  font-size: 9px;
+  color: #718096;
+  letter-spacing: 1px;
+  font-weight: bold;
+}
+
+.sensor-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.sensor-card {
+  min-height: 155px;
+  padding: 22px 18px;
+  border-radius: 12px;
+  border-left: 5px solid;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.04);
+}
+
+.sensor-card h4 {
+  text-align: center;
+  font-size: 9px;
+  letter-spacing: 1px;
+  margin-bottom: 22px;
+}
+
+.sensor-value {
+  font-size: 28px;
+  font-weight: 800;
+  color: #172033;
+}
+
+.sensor-value span {
+  font-size: 12px;
+  font-weight: bold;
+  margin-left: 3px;
+}
+
+.blue {
+  background: #eff6ff;
+  border-color: #3985f6;
+}
+
+.blue h4,
+.blue .sensor-value span {
+  color: #3985f6;
+}
+
+.red {
+  background: #fff1f1;
+  border-color: #ff4545;
+}
+
+.red h4,
+.red .sensor-value span {
+  color: #ff4545;
+}
+
+.orange {
+  background: #fffaea;
+  border-color: #ffa500;
+}
+
+.orange h4,
+.orange .sensor-value span {
+  color: #e99a16;
+}
+
+.card-footer {
+  border-top: 1px solid rgba(0,0,0,0.06);
+  margin-top: 18px;
+  padding-top: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+}
+
+.card-footer span {
+  font-size: 8px;
+  font-weight: bold;
+  color: #8793a5;
+}
+
+.card-footer strong {
+  font-size: 8px;
+  padding: 7px;
+  background: rgba(255,255,255,0.7);
+  border-radius: 4px;
+  color: #3985f6;
+}
+
+.red .card-footer strong,
+.orange .card-footer strong {
+  color: #ed8c24;
+}
+
+footer {
+  margin-top: auto;
+  padding-top: 45px;
+  text-align: center;
+  font-size: 9px;
+  color: #9ca3af;
+  font-style: italic;
+}
+
+@media (max-width: 700px) {
+  .sensor-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard {
+    width: 96%;
+    padding: 25px 15px;
+  }
+}

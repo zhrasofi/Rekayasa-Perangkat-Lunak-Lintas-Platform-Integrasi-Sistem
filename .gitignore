@@ -1,0 +1,25 @@
+```gitignore
+# Node.js
+**/node_modules/
+node_modules/
+**/dist/
+**/coverage/
+
+# Environment dan secret
+**/.env
+**/.env.*
+!**/.env.example
+
+# Flutter
+**/.dart_tool/
+**/build/
+**/android/local.properties
+
+# IDE
+**/.idea/
+**/.vscode/
+
+# OS
+**/Thumbs.db
+**/.DS_Store
+```
